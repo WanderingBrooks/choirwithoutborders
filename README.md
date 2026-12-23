@@ -1,6 +1,6 @@
 # Choir Without Borders
 
-Source for [choirwithoutborders.org](https://www.choirwithoutborders.org/): a single static HTML page with no JavaScript and no build step, hosted on GitHub Pages. Pushing to `main` publishes it.
+Source for [choirwithoutborders.org](https://choirwithoutborders.org/): a single static HTML page with no JavaScript and no build step, hosted on GitHub Pages. Pushing to `main` publishes it.
 
 - `index.html`: the page and its styles
 - `images/`: optimised WebP images
