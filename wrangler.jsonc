@@ -7,5 +7,7 @@
     // Only files in this folder are served.
     "directory": "./public",
     "not_found_handling": "404-page"
-  }
+  },
+  // Required for branch previews, even when empty.
+  "previews": {}
 }
