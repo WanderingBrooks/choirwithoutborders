@@ -1,0 +1,13 @@
+{
+  // Must match the Worker's name in the Cloudflare dashboard.
+  "name": "choirwithoutborders",
+  "compatibility_date": "2026-12-01",
+  "preview_urls": true,
+  "assets": {
+    // Only files in this folder are served.
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  },
+  // Required for branch previews, even when empty.
+  "previews": {}
+}
